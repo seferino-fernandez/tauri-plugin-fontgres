@@ -1,6 +1,6 @@
 {
   "name": "tauri-plugin-fontgres-api",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Seferino Fernandez",
   "description": "JavaScript bindings for tauri-plugin-fontgres: list the system's fonts and answer CSS-style font queries in Tauri v2.",
   "keywords": [
